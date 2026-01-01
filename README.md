@@ -1,10 +1,3 @@
-## Hi there 👋
-
-<!--
-**OMBANKAR990/OMBANKAR990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 ## Hi there 👋 I'm Om Bankar  
 
 🚀 **Data Scientist | AI & ML Enthusiast | NLP Practitioner**
@@ -86,4 +79,3 @@ I enjoy turning complex datasets into **simple, impactful AI solutions** 🚀
 ---
 
 ⭐ *Feel free to explore my repositories, star projects you like, and connect with me!*  
-
